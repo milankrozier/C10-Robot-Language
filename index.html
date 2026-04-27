@@ -3,17 +3,24 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homepage</title>
+    <title>Robot Language</title>
     <link rel="stylesheet" href="screen.css">
   </head>
   <body>
-    <h1>Home</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="about.html">About</a></li>
-      </ul>
-    </nav>
+    <h1>Fake Data from JSONPlaceholder</h1>
+    <button type="button" onclick="fetchPost()">Click Here</button>
+    <div>
+      <h2>ID:</h2><p id="PostId"></p>
+    </div>
+    <div>
+      <h2>Title:</h2><p id="Title"></p>
+    </div>
+    <div>
+      <h2>Body:</h2><p id="Body"></p>
+    </div>
+    <div>
+      <h2>User ID:</h2><p id="UserID"></p>
+    </div>
     <script src="index.js"></script>
   </body>
 </html>
